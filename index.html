@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="pt-BR" data-type="service" data-radius="soft" data-buttons="tonal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- segurança: CSP (o GitHub Pages não deixa enviar cabeçalhos, então vai por meta) e referrer -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; frame-src https://maps.google.com https://www.google.com; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Carolina Santini · Psicóloga e Neuropsicóloga em Jacareí · Avaliação neuropsicológica</title>
+<meta name="description" content="Psicoterapia e avaliação neuropsicológica! Carolina Santini, psicóloga (CRP 06/135507) e neuropsicóloga pelo Einstein, na Vila Branca, em Jacareí/SP. Nota 5,0 no Google.">
+<meta name="page-type" content="service">
+<meta name="site-kind" content="other">
+<!-- só tema claro: impede o modo escuro automático do navegador (e o Dark Reader) de recolorir o site -->
+<meta name="color-scheme" content="only light">
+<meta name="darkreader-lock">
+<meta name="theme-color" content="#f8f6f2">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Carolina Santini · Psicóloga e Neuropsicóloga em Jacareí">
+<meta property="og:description" content="Psicoterapia e avaliação neuropsicológica! Vila Branca, Jacareí/SP. Nota 5,0 no Google.">
+<meta property="og:url" content="https://gustavox222.github.io/carolina-santini/">
+<meta property="og:image" content="https://gustavox222.github.io/carolina-santini/share.jpg?v=1">
+<link rel="canonical" href="https://gustavox222.github.io/carolina-santini/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icone-180.png?v=1" type="image/png">
+<link rel="apple-touch-icon" href="img/icone-180.png?v=1">
+<link rel="preload" as="font" type="font/woff2" href="fonts/gilda-display-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/jost-latin.woff2" crossorigin>
+<link rel="preload" as="image" href="video/hero-poster.webp">
+<link rel="stylesheet" href="css/fonts.css?v=1">
+<link rel="stylesheet" href="css/style.css?v=1">
+<script src="js/boot.js?v=1"></script>
+<link rel="modulepreload" href="assets/moments/moments.js"><link rel="modulepreload" href="assets/moments/lib.js"><link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Psychologist",
+  "name": "Carolina Santini · Psicóloga e Neuropsicóloga",
+  "description": "Psicoterapia e avaliação neuropsicológica!",
+  "image": "https://gustavox222.github.io/carolina-santini/share.jpg?v=1",
+  "url": "https://gustavox222.github.io/carolina-santini/",
+  "telephone": "+55-12-97409-7036",
+  "email": "carolinasantini.psi@gmail.com",
+  "address": {"@type": "PostalAddress", "streetAddress": "R. Alberto Caieiro, 23 - Vila Branca", "addressLocality": "Jacareí", "addressRegion": "SP", "postalCode": "12301-080", "addressCountry": "BR"},
+  "geo": {"@type": "GeoCoordinates", "latitude": -23.2720801, "longitude": -45.9356804},
+  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "19:00"}],
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "34"},
+  "sameAs": ["https://www.instagram.com/carolinasantini.psi/", "https://www.facebook.com/carolinasantini.psi"]
+}
+</script>
+</head>
+<body>
+<!-- deal: service · palette from the logo (teal #50949c, deep teal #2c6e75, ink #17363a, paper #f8f6f2) · Gilda Display / Jost · radius soft
+     hero: background video (backlit leaves, like the logo's branch) · niche: neuropsychology (cognitive-map explorer, assessment steps)
+     moments: word-highlight (#frase) · GSAP: hero entrance, network + branch drawing, steps progress · Motion: springs, magnet -->
+<svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z" fill="currentColor"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11.4A7 7 0 0 1 19 9.6C19 14.9 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="9.6" r="2.6" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.6l1.4 4.2-2 1.4a12 12 0 0 0 6.3 6.3l1.4-2 4.2 1.4v2.6A2 2 0 0 1 18.5 19.5 15 15 0 0 1 4.5 5.5a2 2 0 0 1 2.1-2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4.5 7l7.5 6 7.5-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-screen" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="11.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 20h6M12 16v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-door" viewBox="0 0 24 24"><path d="M6 20.5V4.5a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v16M4 20.5h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="14.5" cy="12.5" r="1.1" fill="currentColor"/></symbol>
+</svg>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="top" data-top>
+  <div class="wrap top__in">
+    <a class="brand" href="#inicio" aria-label="Carolina Santini, psicóloga e neuropsicóloga · início">
+      <img class="brand__logo" src="img/logo.webp?v=1" alt="" width="400" height="409">
+      <span class="brand__txt"><b>Carolina Santini</b><small>Psicologia e Neuropsicologia</small></span>
+    </a>
+    <nav class="nav" aria-label="Seções do site">
+      <a href="#sobre">Sobre</a>
+      <a href="#neuropsicologia">Neuropsicologia</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#psicoterapia">Psicoterapia</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn--sm top__cta" href="https://wa.me/5512974097036?text=Ol%C3%A1%2C%20Carolina!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" data-magnet>
+      <img src="img/icons/whatsapp.svg" alt="" width="18" height="18"> Agendar horário
+    </a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" data-burger><span></span><span></span><span class="sr">Abrir menu</span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden data-menu>
+  <nav aria-label="Menu">
+    <a href="#sobre">Sobre</a>
+    <a href="#neuropsicologia">Neuropsicologia</a>
+    <a href="#como-funciona">Como funciona a avaliação</a>
+    <a href="#psicoterapia">Psicoterapia</a>
+    <a href="#avaliacoes">Avaliações</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <a class="btn" href="https://wa.me/5512974097036?text=Ol%C3%A1%2C%20Carolina!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><img src="img/icons/whatsapp.svg" alt="" width="20" height="20" loading="lazy"> Agendar pelo WhatsApp</a>
+  <p class="menu__meta">Segunda a sexta, das 10h às 19h · Vila Branca, Jacareí</p>
+</div>
+
+<main id="conteudo">
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="inicio" aria-labelledby="hero-title">
+  <div class="hero__media">
+    <video class="hero__video" data-hero-video autoplay muted loop playsinline preload="auto" poster="video/hero-poster.webp" aria-hidden="true">
+      <source src="video/hero.mp4?v=1" type="video/mp4">
+    </video>
+  </div>
+  <div class="wrap hero__in">
+    <div class="hero__txt">
+      <p class="eyebrow eyebrow--hero" data-hero-in>Psicóloga e Neuropsicóloga · CRP 06/135507</p>
+      <h1 class="hero__t" id="hero-title" data-hero-title>Psicoterapia e avaliação <em>neuropsicológica!</em></h1>
+      <p class="hero__lead" data-hero-in>Sou Carolina Santini. Ajudo crianças, adultos e idosos a entender como a mente funciona (atenção, memória, emoções) e a cuidar dela com método e acolhimento, na Vila Branca, em Jacareí.</p>
+      <div class="hero__cta" data-hero-in>
+        <a class="btn btn--lg" href="https://wa.me/5512974097036?text=Ol%C3%A1%2C%20Carolina!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" data-magnet><img src="img/icons/whatsapp.svg" alt="" width="20" height="20"> Agendar pelo WhatsApp</a>
+        <a class="btn btn--lg btn--glass" href="#como-funciona">Como é a avaliação</a>
+      </div>
+      <p class="hero__mini" data-hero-in><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><b>5,0 no Google</b><span>34 avaliações</span></p>
+    </div>
+    <aside class="hero__card" data-hero-card aria-label="Nota no Google">
+      <div class="hero__score"><b>5,0</b><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><small>34 avaliações no Google</small></div>
+      <p class="hero__quote">“Me senti realmente vista e acolhida.”</p>
+      <p class="hero__by">Kátia Tamara, sobre a avaliação neuropsicológica</p>
+    </aside>
+  </div>
+  <button class="hero__pause" type="button" data-video-toggle aria-pressed="false" aria-label="Pausar o vídeo de fundo"><svg class="i-pause"><use href="#i-pause"/></svg><svg class="i-play"><use href="#i-play"/></svg></button>
+</section>
+
+<!-- ========== FAIXA (marquee) ========== -->
+<div class="band" aria-label="O que a avaliação neuropsicológica investiga">
+  <div class="band__track" data-marquee>
+    <ul class="band__list">
+      <li>Atenção</li><li>Memória</li><li>Linguagem</li><li>Planejamento</li><li>Organização</li><li>Raciocínio</li><li>Emoções</li><li>Comportamento</li>
+    </ul>
+    <ul class="band__list" aria-hidden="true">
+      <li>Atenção</li><li>Memória</li><li>Linguagem</li><li>Planejamento</li><li>Organização</li><li>Raciocínio</li><li>Emoções</li><li>Comportamento</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ========== SOBRE ========== -->
+<section class="sec sobre" id="sobre" aria-labelledby="sobre-title">
+  <div class="wrap split">
+    <figure class="sobre__fig">
+      <img src="img/fotos/carolina.webp?v=1" srcset="img/fotos/carolina-480.webp?v=1 480w, img/fotos/carolina.webp?v=1 880w" sizes="(max-width: 900px) 90vw, 40vw" alt="Retrato da psicóloga Carolina Santini, sorrindo, de camisa branca" width="880" height="1100" loading="lazy" decoding="async">
+      <svg class="branch" viewBox="0 0 160 260" aria-hidden="true" data-branch>
+        <path class="branch__stem" d="M20 250 C 50 200, 70 150, 100 100 S 140 30, 150 10"/>
+        <path class="branch__leaf" d="M44 206 C 20 196, 8 176, 6 156 C 28 164, 42 182, 44 206 Z"/>
+        <path class="branch__leaf" d="M52 194 C 74 186, 90 170, 96 150 C 72 156, 56 172, 52 194 Z"/>
+        <path class="branch__leaf" d="M70 160 C 46 150, 36 128, 36 108 C 58 118, 70 138, 70 160 Z"/>
+        <path class="branch__leaf" d="M82 140 C 104 130, 118 112, 122 92 C 98 100, 84 118, 82 140 Z"/>
+        <path class="branch__leaf" d="M104 98 C 84 86, 78 64, 80 46 C 100 58, 108 78, 104 98 Z"/>
+        <path class="branch__leaf" d="M118 76 C 138 64, 148 46, 150 28 C 128 38, 118 56, 118 76 Z"/>
+      </svg>
+      <span class="sobre__seal" aria-hidden="true"><b>10</b><small>anos de<br>psicologia</small></span>
+    </figure>
+    <div class="sobre__txt">
+      <p class="eyebrow">Quem sou eu</p>
+      <h2 class="h2" id="sobre-title" data-split>Prazer, sou <em>Carolina Santini</em></h2>
+      <p class="lead">Sou psicóloga, com formação em Terapia Cognitivo-Comportamental, e neuropsicóloga pelo Instituto Israelita de Ensino e Pesquisa do Hospital Albert Einstein, em São Paulo.</p>
+      <p class="sobre__p">Atuei durante nove anos com avaliação psicológica e recrutamento e seleção, mas meu coração sempre foi da área clínica. Por isso fiz a transição de carreira para atuar exclusivamente com psicoterapia e neuropsicologia. Quero te ajudar a ser mais feliz, se conhecendo por meio da terapia e da avaliação, e a construir, juntos, possibilidades de desenvolvimento cognitivo, emocional e comportamental.</p>
+      <ul class="creds">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Psicóloga CRP 06/135507</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Neuropsicologia pelo Einstein (SP)</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Terapia Cognitivo-Comportamental</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Especialização em Gestão do Capital Humano (FAAP)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ========== NEUROPSICOLOGIA: mapa das funções ========== -->
+<section class="sec neuro" id="neuropsicologia" aria-labelledby="neuro-title">
+  <div class="wrap">
+    <div class="sec__head sec__head--row">
+      <div>
+        <p class="eyebrow">Avaliação neuropsicológica</p>
+        <h2 class="h2" id="neuro-title" data-split>Um mapa de como a sua <em>mente funciona hoje</em></h2>
+      </div>
+      <p class="lead">A avaliação mapeia o funcionamento atual da cognição e liga esse retrato às emoções e ao comportamento, a partir da sua queixa. Toque em cada função para ver o que ela investiga.</p>
+    </div>
+    <div class="neuro__grid" data-neuro>
+      <div class="neuro__map">
+        <svg class="net" viewBox="30 30 470 380" role="img" aria-label="Mapa das funções cognitivas investigadas" data-net>
+          <g class="net__lines">
+            <path d="M130 120 Q 200 140 265 205"/><path d="M300 80 Q 280 140 265 205"/><path d="M420 170 Q 340 180 265 205"/>
+            <path d="M110 270 Q 190 230 265 205"/><path d="M260 330 Q 270 270 265 205"/><path d="M400 310 Q 330 250 265 205"/>
+            <path d="M130 120 Q 210 70 300 80"/><path d="M300 80 Q 380 100 420 170"/><path d="M420 170 Q 430 250 400 310"/>
+            <path d="M400 310 Q 330 350 260 330"/><path d="M260 330 Q 170 320 110 270"/><path d="M110 270 Q 90 190 130 120"/>
+            <path d="M200 170 Q 230 150 340 160"/><path d="M190 250 Q 260 280 330 250"/><path d="M160 190 Q 180 230 190 250"/><path d="M360 230 Q 350 200 340 160"/>
+          </g>
+          <g class="net__dots">
+            <circle cx="200" cy="170" r="4"/><circle cx="340" cy="160" r="4"/><circle cx="190" cy="250" r="4"/><circle cx="330" cy="250" r="4"/>
+            <circle cx="160" cy="190" r="3"/><circle cx="360" cy="230" r="3"/><circle cx="220" cy="105" r="3"/><circle cx="300" cy="295" r="3"/>
+            <circle class="net__hub" cx="265" cy="205" r="9"/>
+          </g>
+          <g class="net__nodes">
+            <g class="node is-on" data-node="0" transform="translate(130 120)"><circle class="node__halo" r="30"/><circle class="node__dot" r="12"/><text y="-22" text-anchor="middle">Atenção</text></g>
+            <g class="node" data-node="1" transform="translate(300 80)"><circle class="node__halo" r="30"/><circle class="node__dot" r="12"/><text y="-22" text-anchor="middle">Memória</text></g>
+            <g class="node" data-node="2" transform="translate(420 170)"><circle class="node__halo" r="30"/><circle class="node__dot" r="12"/><text y="-22" text-anchor="middle">Executivas</text></g>
+            <g class="node" data-node="3" transform="translate(110 270)"><circle class="node__halo" r="30"/><circle class="node__dot" r="12"/><text y="34" text-anchor="middle">Linguagem</text></g>
+            <g class="node" data-node="4" transform="translate(260 330)"><circle class="node__halo" r="30"/><circle class="node__dot" r="12"/><text y="36" text-anchor="middle">Percepção</text></g>
+            <g class="node" data-node="5" transform="translate(400 310)"><circle class="node__halo" r="30"/><circle class="node__dot" r="12"/><text y="36" text-anchor="middle">Emoções</text></g>
+          </g>
+        </svg>
+      </div>
+      <div class="neuro__panel">
+        <div class="tabs" role="tablist" aria-label="Funções cognitivas">
+          <button class="tab is-on" type="button" role="tab" id="tab-0" aria-selected="true" aria-controls="fn-0" data-tab="0">Atenção</button>
+          <button class="tab" type="button" role="tab" id="tab-1" aria-selected="false" aria-controls="fn-1" tabindex="-1" data-tab="1">Memória</button>
+          <button class="tab" type="button" role="tab" id="tab-2" aria-selected="false" aria-controls="fn-2" tabindex="-1" data-tab="2">Funções executivas</button>
+          <button class="tab" type="button" role="tab" id="tab-3" aria-selected="false" aria-controls="fn-3" tabindex="-1" data-tab="3">Linguagem</button>
+          <button class="tab" type="button" role="tab" id="tab-4" aria-selected="false" aria-controls="fn-4" tabindex="-1" data-tab="4">Percepção</button>
+          <button class="tab" type="button" role="tab" id="tab-5" aria-selected="false" aria-controls="fn-5" tabindex="-1" data-tab="5">Emoções</button>
+        </div>
+        <div class="fn is-on" role="tabpanel" id="fn-0" aria-labelledby="tab-0" tabindex="0" data-fn>
+          <span class="fn__n">01 / 06</span>
+          <h3>Atenção</h3>
+          <p>A capacidade de manter o foco, alternar entre tarefas e filtrar o que distrai.</p>
+          <p class="fn__sig"><b>Sinais no dia a dia</b>Perder o fio da conversa, deixar tarefas pela metade, errar por descuido.</p>
+        </div>
+        <div class="fn" role="tabpanel" id="fn-1" aria-labelledby="tab-1" tabindex="0" hidden data-fn>
+          <span class="fn__n">02 / 06</span>
+          <h3>Memória</h3>
+          <p>Como você guarda, retém e recupera informações: o que foi dito, lido ou combinado.</p>
+          <p class="fn__sig"><b>Sinais no dia a dia</b>Esquecer recados e compromissos, precisar reler várias vezes, perder objetos.</p>
+        </div>
+        <div class="fn" role="tabpanel" id="fn-2" aria-labelledby="tab-2" tabindex="0" hidden data-fn>
+          <span class="fn__n">03 / 06</span>
+          <h3>Funções executivas</h3>
+          <p>Planejar, organizar, controlar impulsos e mudar de estratégia quando algo não funciona.</p>
+          <p class="fn__sig"><b>Sinais no dia a dia</b>Procrastinar, se perder na organização da rotina, agir por impulso.</p>
+        </div>
+        <div class="fn" role="tabpanel" id="fn-3" aria-labelledby="tab-3" tabindex="0" hidden data-fn>
+          <span class="fn__n">04 / 06</span>
+          <h3>Linguagem</h3>
+          <p>Compreender e se expressar: falar, ler, escrever e acompanhar instruções.</p>
+          <p class="fn__sig"><b>Sinais no dia a dia</b>Dificuldade para achar as palavras, para ler ou para entender um enunciado.</p>
+        </div>
+        <div class="fn" role="tabpanel" id="fn-4" aria-labelledby="tab-4" tabindex="0" hidden data-fn>
+          <span class="fn__n">05 / 06</span>
+          <h3>Percepção e raciocínio</h3>
+          <p>Perceber, organizar e reproduzir o que se vê, raciocinar e resolver problemas.</p>
+          <p class="fn__sig"><b>Sinais no dia a dia</b>Dificuldade para copiar, montar, se orientar no espaço ou seguir uma lógica.</p>
+        </div>
+        <div class="fn" role="tabpanel" id="fn-5" aria-labelledby="tab-5" tabindex="0" hidden data-fn>
+          <span class="fn__n">06 / 06</span>
+          <h3>Emoções e comportamento</h3>
+          <p>Como humor, ansiedade e comportamento se relacionam com a cognição, e vice-versa.</p>
+          <p class="fn__sig"><b>Sinais no dia a dia</b>Irritabilidade, ansiedade ou baixa autoestima que atrapalham a escola, o trabalho ou as relações.</p>
+        </div>
+        <p class="neuro__note">O resultado também ajuda no diagnóstico feito por fonoaudiólogos, neurologistas, psiquiatras, geriatras, psicólogos e psicopedagogos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PARA QUEM ========== -->
+<section class="sec pq" id="para-quem" aria-labelledby="pq-title">
+  <div class="wrap">
+    <div class="sec__head sec__head--row">
+      <div>
+        <p class="eyebrow">Para quem é</p>
+        <h2 class="h2" id="pq-title" data-split>Cada fase da vida tem <em>a sua pergunta</em></h2>
+      </div>
+      <p class="lead">A avaliação começa por uma queixa: algo que preocupa você, a sua família, a escola ou o seu médico. A partir dela, eu escolho o que investigar e como.</p>
+    </div>
+    <ul class="pq__grid">
+      <li class="pq__card" data-spot>
+        <div class="pq__img"><img src="img/fotos/crianca.webp?v=1" srcset="img/fotos/crianca-600.webp?v=1 600w, img/fotos/crianca.webp?v=1 1200w" sizes="(max-width: 640px) 90vw, (max-width: 1180px) 45vw, 400px" alt="Criança desenhando com giz de cera em uma mesa de madeira" width="1200" height="800" loading="lazy" decoding="async"></div>
+        <h3>Crianças e adolescentes</h3>
+        <p>Dificuldades na escola, de atenção, de aprendizagem ou de comportamento que a família e os professores percebem.</p>
+      </li>
+      <li class="pq__card" data-spot>
+        <div class="pq__img"><img src="img/fotos/anotacoes.webp?v=1" srcset="img/fotos/anotacoes-600.webp?v=1 600w, img/fotos/anotacoes.webp?v=1 1200w" sizes="(max-width: 640px) 90vw, (max-width: 1180px) 45vw, 400px" alt="Pessoa fazendo anotações em um caderno ao lado do notebook" width="1200" height="800" loading="lazy" decoding="async"></div>
+        <h3>Adultos</h3>
+        <p>Desatenção, esquecimentos, procrastinação ou uma suspeita diagnóstica (como TDAH) que nunca foi investigada.</p>
+      </li>
+      <li class="pq__card" data-spot>
+        <div class="pq__img"><img src="img/fotos/cha.webp?v=1" srcset="img/fotos/cha-600.webp?v=1 600w, img/fotos/cha.webp?v=1 1200w" sizes="(max-width: 640px) 90vw, (max-width: 1180px) 45vw, 400px" alt="Mãos escrevendo em um caderno ao lado de uma xícara de café e flores" width="1200" height="800" loading="lazy" decoding="async"></div>
+        <h3>Idosos</h3>
+        <p>Mudanças de memória ou de rotina que preocupam a família, com apoio ao diagnóstico do geriatra ou do neurologista.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== COMO FUNCIONA ========== -->
+<section class="sec steps" id="como-funciona" aria-labelledby="steps-title">
+  <div class="wrap">
+    <div class="sec__head sec__head--row">
+      <div>
+        <p class="eyebrow">Como funciona a avaliação</p>
+        <h2 class="h2" id="steps-title" data-split>Da primeira conversa <em>à devolutiva</em></h2>
+      </div>
+      <p class="lead">O processo acontece em sessões presenciais, divididas entre entrevistas clínicas, aplicação de testes neuropsicológicos e a devolutiva, com a entrega do laudo.</p>
+    </div>
+    <div class="steps__grid">
+      <figure class="steps__fig">
+        <img src="img/fotos/hanoi.webp?v=1" srcset="img/fotos/hanoi-600.webp?v=1 600w, img/fotos/hanoi.webp?v=1 1200w" sizes="(max-width: 900px) 92vw, 42vw" alt="Torre de Londres: tabuleiro de madeira com três hastes e bolas coloridas, um teste de planejamento" width="1200" height="800" loading="lazy" decoding="async">
+        <figcaption>A Torre de Londres, um dos testes clássicos de planejamento.</figcaption>
+      </figure>
+      <div class="steps__track" data-steps>
+        <span class="steps__line" aria-hidden="true"><span data-steps-fill></span></span>
+        <ol class="steps__list">
+        <li class="step"><span class="step__n">1</span><div><h3>Primeira conversa</h3><p>Entendo a queixa, a sua história e o que você, a família, a escola ou o médico querem responder com a avaliação.</p></div></li>
+        <li class="step"><span class="step__n">2</span><div><h3>Testes e tarefas</h3><p>Sessões com testes neuropsicológicos padronizados de atenção, memória, linguagem, raciocínio e planejamento.</p></div></li>
+        <li class="step"><span class="step__n">3</span><div><h3>Escuta de quem convive</h3><p>Quando faz sentido, converso com familiares, escola ou pessoas próximas para olhar além dos testes.</p></div></li>
+        <li class="step"><span class="step__n">4</span><div><h3>Análise e laudo</h3><p>Relaciono os resultados aos aspectos emocionais e comportamentais e escrevo o laudo neuropsicológico.</p></div></li>
+        <li class="step"><span class="step__n">5</span><div><h3>Devolutiva</h3><p>Explico o porquê de cada resultado, tiro todas as dúvidas e entrego o laudo com as orientações e encaminhamentos.</p></div></li>
+      </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FRASE (momento: word-highlight) ========== -->
+<section class="sec frase" id="frase" data-moment="word-highlight" aria-labelledby="frase-title">
+  <div class="wrap frase__in">
+    <div class="frase__txt">
+      <h2 class="eyebrow" id="frase-title">Do Instagram da Carolina</h2>
+      <p class="mo-wh__text">Mudar não acontece de uma hora pra outra. A psicologia mostra que a mudança é <strong>um processo, com etapas</strong>, e cada uma delas merece cuidado.</p>
+      <p class="frase__by"><a href="https://www.instagram.com/carolinasantini.psi/" target="_blank" rel="noopener">@carolinasantini.psi</a></p>
+    </div>
+    <figure class="frase__fig">
+      <img src="img/fotos/quebra-cabeca.webp?v=1" srcset="img/fotos/quebra-cabeca-600.webp?v=1 600w, img/fotos/quebra-cabeca.webp?v=1 1200w" sizes="(max-width: 900px) 92vw, 34vw" alt="Peças vermelhas de quebra-cabeça espalhadas sobre a mesa" width="1200" height="800" loading="lazy" decoding="async">
+    </figure>
+  </div>
+</section>
+
+<!-- ========== PSICOTERAPIA ========== -->
+<section class="sec tcc" id="psicoterapia" aria-labelledby="tcc-title">
+  <div class="wrap split split--rev">
+    <div class="tcc__txt">
+      <p class="eyebrow">Psicoterapia</p>
+      <h2 class="h2" id="tcc-title" data-split>Terapia cognitivo-comportamental, <em>presencial ou on-line</em></h2>
+      <p class="lead">A psicoterapia ajuda no autoconhecimento e nas situações que geram sofrimento. É um processo colaborativo, que se apoia na relação de confiança entre psicóloga e paciente.</p>
+      <p class="tcc__p">A TCC busca aliviar os sintomas e resolver os problemas que você traz, com suporte emocional e resultados mais duradouros.</p>
+      <ul class="chips" aria-label="Temas comuns na terapia">
+        <li>Ansiedade</li><li>Depressão</li><li>Estresse</li><li>Conflitos nas relações</li><li>Dificuldade de atenção</li><li>Autoconhecimento</li>
+      </ul>
+      <div class="modes">
+        <div class="mode"><svg aria-hidden="true"><use href="#i-door"/></svg><span><b>Presencial</b><small>Vila Branca, Jacareí</small></span></div>
+        <div class="mode"><svg aria-hidden="true"><use href="#i-screen"/></svg><span><b>On-line</b><small>De onde você estiver</small></span></div>
+      </div>
+      <a class="btn" href="https://wa.me/5512974097036?text=Ol%C3%A1%2C%20Carolina!%20Quero%20saber%20mais%20sobre%20a%20psicoterapia." target="_blank" rel="noopener"><img src="img/icons/whatsapp.svg" alt="" width="20" height="20" loading="lazy"> Quero começar a terapia</a>
+    </div>
+    <figure class="tcc__fig">
+      <img src="img/fotos/caderno.webp?v=1" srcset="img/fotos/caderno-600.webp?v=1 600w, img/fotos/caderno.webp?v=1 1200w" sizes="(max-width: 900px) 92vw, 44vw" alt="Mulher sentada em uma poltrona escrevendo em um caderno" width="1200" height="800" loading="lazy" decoding="async">
+    </figure>
+  </div>
+</section>
+
+<!-- ========== CONSULTÓRIO ========== -->
+<section class="sec cons" id="consultorio" aria-labelledby="cons-title">
+  <div class="wrap">
+    <div class="sec__head sec__head--row">
+      <div>
+        <p class="eyebrow">O consultório</p>
+        <h2 class="h2" id="cons-title" data-split>Um lugar calmo na <em>Vila Branca</em></h2>
+      </div>
+      <p class="lead">Poltronas confortáveis, luz natural e silêncio: o espaço foi pensado para que a conversa e os testes aconteçam sem pressa.</p>
+    </div>
+    <div class="cons__grid">
+      <figure class="cons__big"><img src="img/fotos/consultorio.webp?v=1" alt="Sala de atendimento com poltronas claras, mesa redonda, parede terracota e plantas" width="900" height="1125" loading="lazy" decoding="async"></figure>
+      <figure class="cons__wide"><img src="img/fotos/consultorio-2.webp?v=1" alt="Duas poltronas escuras e um puff sobre tapete geométrico, diante de uma janela ampla" width="1200" height="800" loading="lazy" decoding="async"></figure>
+      <dl class="cons__facts">
+        <div><dt>Onde</dt><dd>R. Alberto Caieiro, 23 · Vila Branca, Jacareí - SP</dd></div>
+        <div><dt>Quando</dt><dd>Segunda a sexta, das 10h às 19h</dd></div>
+        <div><dt>Como</dt><dd>Avaliação presencial · terapia presencial ou on-line</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ========== AVALIAÇÕES ========== -->
+<section class="sec rev" id="avaliacoes" aria-labelledby="rev-title">
+  <div class="wrap">
+    <div class="sec__head sec__head--row">
+      <div>
+        <p class="eyebrow">Avaliações no Google</p>
+        <h2 class="h2" id="rev-title" data-split>34 avaliações, <em>todas com 5 estrelas</em></h2>
+      </div>
+      <div class="score">
+        <span class="score__n" data-count="5" data-dec="1">5,0</span>
+        <span class="stars stars--big" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+        <span class="score__t">Nota média no Google Maps</span>
+      </div>
+    </div>
+    <div class="rev__grid">
+      <blockquote class="rc rc--feat">
+        <p>“Profissional excepcional! Acolheu todas as minhas inquietações durante minha investigação neuropsicológica e foi abrangente, indo além dos testes diagnósticos, com entrevistas com pessoas próximas a mim. Me senti realmente vista e acolhida. Seguirei realizando minhas terapias com ela.”</p>
+        <footer><b>Kátia Tamara</b><span>Google · há 9 meses</span></footer>
+      </blockquote>
+      <blockquote class="rc">
+        <p>“No dia de apresentar o resultado da avaliação, foi muito clara, explicou o porquê de cada resultado e também tirou todas as dúvidas.”</p>
+        <footer><b>Maria Alice S. M. Tosetto</b><span>Google · há 4 meses</span></footer>
+      </blockquote>
+      <blockquote class="rc">
+        <p>“Profissional muito competente e especializada. Fez o meu processo de avaliação neuropsicológica com muito profissionalismo e bem detalhado.”</p>
+        <footer><b>Arnaldo José L. C. Correa</b><span>Google · há 3 meses</span></footer>
+      </blockquote>
+      <blockquote class="rc">
+        <p>“Extremamente atenciosa e precisa nas avaliações, além de ser uma querida, muito empática.”</p>
+        <footer><b>Aline Samara</b><span>Google · há 5 meses</span></footer>
+      </blockquote>
+      <blockquote class="rc">
+        <p>“A Carol é uma excelente profissional! Super recomendo!”</p>
+        <footer><b>Camila Imamura</b><span>Google · há 1 mês</span></footer>
+      </blockquote>
+    </div>
+    <p class="rev__foot"><a class="btn btn--tonal" href="https://www.google.com/maps/place/Carolina+Santini+-+Psic%C3%B3loga+e+Neuropsic%C3%B3loga/data=!4m2!3m1!1s0x94cdcb88bf0c171b:0x761ec6010e6178e6" target="_blank" rel="noopener"><img src="img/icons/google.svg" alt="" width="18" height="18" loading="lazy"> Ler todas no Google</a></p>
+  </div>
+</section>
+
+<!-- ========== DÚVIDAS ========== -->
+<section class="sec faq" id="duvidas" aria-labelledby="faq-title">
+  <div class="wrap split split--top">
+    <div class="faq__head">
+      <p class="eyebrow">Dúvidas frequentes</p>
+      <h2 class="h2" id="faq-title" data-split>Antes de <em>marcar</em></h2>
+      <p class="lead">Se a sua pergunta não estiver aqui, mande uma mensagem. Eu respondo pelo WhatsApp.</p>
+    </div>
+    <div class="faq__list">
+      <details class="qa" data-qa>
+        <summary>Preciso de encaminhamento médico para a avaliação?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="qa__a"><p>Não é obrigatório. Muitas pessoas chegam por conta própria. Se você tiver um pedido do seu médico ou um relatório da escola, traga na primeira conversa: ele ajuda a definir o foco da avaliação.</p></div>
+      </details>
+      <details class="qa" data-qa>
+        <summary>Quantas sessões a avaliação leva?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="qa__a"><p>Depende da idade, da queixa e do que precisa ser investigado. Na primeira conversa eu explico o plano e quantos encontros devem ser necessários até a devolutiva.</p></div>
+      </details>
+      <details class="qa" data-qa>
+        <summary>A avaliação pode ser on-line?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="qa__a"><p>Não. A avaliação neuropsicológica é feita presencialmente, no consultório da Vila Branca. A psicoterapia pode ser presencial ou on-line.</p></div>
+      </details>
+      <details class="qa" data-qa>
+        <summary>O que é a devolutiva?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="qa__a"><p>É o encontro final, em que eu explico os resultados com uma linguagem clara, respondo às dúvidas e entrego o laudo neuropsicológico com as orientações e os encaminhamentos.</p></div>
+      </details>
+      <details class="qa" data-qa>
+        <summary>Como agendar e saber os valores?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <div class="qa__a"><p>Pelo WhatsApp <a href="https://wa.me/5512974097036" target="_blank" rel="noopener">(12) 97409-7036</a> ou pelo e-mail <a href="mailto:carolinasantini.psi@gmail.com">carolinasantini.psi@gmail.com</a>. Os valores e as formas de pagamento eu passo por mensagem, conforme o atendimento.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ========== INSTAGRAM ========== -->
+<section class="sec ig" id="instagram" aria-labelledby="ig-title">
+  <div class="wrap">
+    <div class="sec__head sec__head--row">
+      <div>
+        <p class="eyebrow">No Instagram</p>
+        <h2 class="h2" id="ig-title" data-split>Cuidando do seu <em>cérebro</em>, toda semana</h2>
+      </div>
+      <div class="ig__head">
+        <p class="lead">Reflexões curtas sobre emoções, hábitos, ansiedade e neuropsicologia em @carolinasantini.psi.</p>
+        <a class="btn" href="https://www.instagram.com/carolinasantini.psi/" target="_blank" rel="noopener"><img src="img/icons/instagram.svg" alt="" width="20" height="20" loading="lazy"> Seguir no Instagram</a>
+      </div>
+    </div>
+    <ul class="ig__grid">
+      <li><a href="https://www.instagram.com/carolinasantini.psi/" target="_blank" rel="noopener" aria-label="Foto da Carolina Santini (abre o Instagram)"><img src="img/ig/post-1.webp?v=1" alt="Carolina Santini sorrindo, apoiada no braço" width="361" height="451" loading="lazy" decoding="async"></a></li>
+      <li><a href="https://www.instagram.com/carolinasantini.psi/" target="_blank" rel="noopener" aria-label="Post: Está tudo bem, tente amanhã (abre o Instagram)"><img src="img/ig/post-2.webp?v=1" alt="Post do Instagram: it's ok, try tomorrow, sobre gentileza com o próprio dia" width="480" height="600" loading="lazy" decoding="async"></a></li>
+      <li><a href="https://www.instagram.com/carolinasantini.psi/" target="_blank" rel="noopener" aria-label="Post: A mudança tem 5 etapas (abre o Instagram)"><img src="img/ig/post-3.webp?v=1" alt="Post do Instagram: mudar não é evento, é processo, e ele tem 5 etapas" width="480" height="600" loading="lazy" decoding="async"></a></li>
+      <li><a href="https://www.instagram.com/carolinasantini.psi/" target="_blank" rel="noopener" aria-label="Post: O que te deixa sem energia (abre o Instagram)"><img src="img/ig/post-4.webp?v=1" alt="Post do Instagram: o que te deixa chocha, capenga, anêmica, frágil e inconsistente?" width="480" height="600" loading="lazy" decoding="async"></a></li>
+      <li><a href="https://www.instagram.com/carolinasantini.psi/" target="_blank" rel="noopener" aria-label="Post: Parece solução, mas é fuga (abre o Instagram)"><img src="img/ig/post-5.webp?v=1" alt="Post do Instagram: parece solução, mas é fuga! Você já fez isso sem perceber?" width="480" height="600" loading="lazy" decoding="async"></a></li>
+      <li><a href="https://www.instagram.com/carolinasantini.psi/" target="_blank" rel="noopener" aria-label="Vídeo: Mudanças (abre o Instagram)"><img src="img/ig/post-6.webp?v=1" alt="Vídeo do Instagram: Mudanças, sobre céu azul com nuvens" width="360" height="450" loading="lazy" decoding="async"></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== CONTATO ========== -->
+<section class="sec cont" id="contato" aria-labelledby="cont-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="eyebrow eyebrow--light">Contato e localização</p>
+      <h2 class="h2 h2--light" id="cont-title" data-split>Como chegar ao <em>consultório</em></h2>
+    </div>
+    <div class="cont__grid">
+      <div class="map">
+        <template data-map-tpl><iframe title="Mapa: consultório da psicóloga Carolina Santini na Vila Branca, Jacareí" src="https://maps.google.com/maps?q=Carolina%20Santini%20Psic%C3%B3loga%2C%20R.%20Alberto%20Caieiro%2C%2023%20-%20Vila%20Branca%2C%20Jacare%C3%AD%20-%20SP&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></template>
+        <div class="map__ph" data-map-ph>
+          <div class="map__card">
+            <span class="map__pin"><svg aria-hidden="true"><use href="#i-pin"/></svg></span>
+            <p class="map__addr">R. Alberto Caieiro, 23<br>Vila Branca · Jacareí - SP</p>
+            <a class="btn btn--light" href="https://www.google.com/maps/place/Carolina+Santini+-+Psic%C3%B3loga+e+Neuropsic%C3%B3loga/data=!4m2!3m1!1s0x94cdcb88bf0c171b:0x761ec6010e6178e6" target="_blank" rel="noopener" data-map-load>Ver o mapa interativo</a>
+            <p class="map__note">O mapa do Google só carrega depois do clique. <a href="politica-privacidade.html">Privacidade</a></p>
+          </div>
+        </div>
+      </div>
+      <div class="info">
+        <div class="info__row">
+          <svg class="info__ico" aria-hidden="true"><use href="#i-pin"/></svg>
+          <div>
+            <h3>Endereço</h3>
+            <p>R. Alberto Caieiro, 23<br>Vila Branca, Jacareí - SP · CEP 12301-080</p>
+          </div>
+        </div>
+        <div class="info__row">
+          <svg class="info__ico" aria-hidden="true"><use href="#i-clock"/></svg>
+          <div>
+            <h3>Horário <span class="open" data-open hidden></span></h3>
+            <table class="hours">
+              <caption class="sr">Horário de atendimento</caption>
+              <tbody>
+                <tr data-day="1"><th scope="row">Segunda</th><td>10h às 19h</td></tr>
+                <tr data-day="2"><th scope="row">Terça</th><td>10h às 19h</td></tr>
+                <tr data-day="3"><th scope="row">Quarta</th><td>10h às 19h</td></tr>
+                <tr data-day="4"><th scope="row">Quinta</th><td>10h às 19h</td></tr>
+                <tr data-day="5"><th scope="row">Sexta</th><td>10h às 19h</td></tr>
+                <tr data-day="6"><th scope="row">Sábado</th><td>Fechado</td></tr>
+                <tr data-day="0"><th scope="row">Domingo</th><td>Fechado</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="info__row">
+          <svg class="info__ico" aria-hidden="true"><use href="#i-phone"/></svg>
+          <div>
+            <h3>Telefone e WhatsApp</h3>
+            <a class="tel" href="tel:+5512974097036">(12) 97409-7036</a>
+          </div>
+        </div>
+        <div class="info__row">
+          <svg class="info__ico" aria-hidden="true"><use href="#i-mail"/></svg>
+          <div>
+            <h3>E-mail</h3>
+            <a class="mail" href="mailto:carolinasantini.psi@gmail.com">carolinasantini.psi@gmail.com</a>
+          </div>
+        </div>
+        <div class="info__btns">
+          <a class="btn btn--light" href="https://wa.me/5512974097036?text=Ol%C3%A1%2C%20Carolina!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><img src="img/icons/whatsapp.svg" alt="" width="20" height="20" loading="lazy"> WhatsApp</a>
+          <a class="btn btn--line-light" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.+Alberto+Caieiro%2C+23+-+Vila+Branca%2C+Jacare%C3%AD+-+SP" target="_blank" rel="noopener">Traçar rota</a>
+        </div>
+        <div class="social">
+          <h3>Redes sociais</h3>
+          <ul>
+            <li><a href="https://www.instagram.com/carolinasantini.psi/" target="_blank" rel="noopener"><img src="img/icons/instagram.svg" alt="" width="22" height="22" loading="lazy"><span>@carolinasantini.psi</span></a></li>
+            <li><a href="https://www.facebook.com/carolinasantini.psi" target="_blank" rel="noopener"><img src="img/icons/facebook.svg" alt="" width="22" height="22" loading="lazy"><span>Facebook</span></a></li>
+            <li><a href="https://www.google.com/maps/place/Carolina+Santini+-+Psic%C3%B3loga+e+Neuropsic%C3%B3loga/data=!4m2!3m1!1s0x94cdcb88bf0c171b:0x761ec6010e6178e6" target="_blank" rel="noopener"><img src="img/icons/googlemaps.svg" alt="" width="22" height="22" loading="lazy"><span>Google Maps</span></a></li>
+            <li><a href="https://waze.com/ul?ll=-23.2720801%2C-45.9356804&amp;navigate=yes" target="_blank" rel="noopener"><img src="img/icons/waze.svg" alt="" width="22" height="22" loading="lazy"><span>Waze</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FECHAMENTO ========== -->
+<section class="sec close" id="agendar" aria-labelledby="close-title">
+  <div class="wrap close__in">
+    <img class="close__mark" src="img/logo.webp?v=1" alt="" width="400" height="409" loading="lazy">
+    <h2 class="close__t" id="close-title" data-split>Vamos entender juntos <em>o que está acontecendo?</em></h2>
+    <p class="lead">Mande uma mensagem contando o que você procura, para você ou para alguém da sua família. Eu explico como funciona e a gente encontra o melhor horário.</p>
+    <a class="btn btn--lg" href="https://wa.me/5512974097036?text=Ol%C3%A1%2C%20Carolina!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" data-magnet><img src="img/icons/whatsapp.svg" alt="" width="22" height="22" loading="lazy"> Agendar pelo WhatsApp</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="foot__brand">
+      <img class="foot__logo" src="img/logo.webp?v=1" alt="Carolina Santini · Psicologia e Neuropsicologia" width="400" height="409" loading="lazy">
+      <p class="foot__bio">Psicoterapia e avaliação neuropsicológica!</p>
+      <p>Carolina Santini · Psicóloga CRP 06/135507 · Neuropsicóloga</p>
+    </div>
+    <div class="foot__visit">
+      <h3>Visite</h3>
+      <p>R. Alberto Caieiro, 23<br>Vila Branca, Jacareí - SP</p>
+      <p>Segunda a sexta, 10h às 19h</p>
+      <p><a href="tel:+5512974097036">(12) 97409-7036</a></p>
+    </div>
+    <nav class="foot__nav" aria-label="Rodapé">
+      <h3>Navegue</h3>
+      <a href="#sobre">Sobre</a>
+      <a href="#neuropsicologia">Neuropsicologia</a>
+      <a href="#psicoterapia">Psicoterapia</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="foot__legal">
+      <h3>Informações</h3>
+      <a href="politica-privacidade.html">Política de privacidade</a>
+      <a href="credits.html">Créditos das imagens</a>
+      <p>Em caso de crise ou risco à vida, ligue 188 (CVV) ou 192 (SAMU).</p>
+    </div>
+  </div>
+  <div class="wrap foot__bar">
+    <p>© 2026 Carolina Santini · Psicologia e Neuropsicologia</p>
+    <p>Fotos de banco: Wikimedia Commons e vídeo Mixkit · <a href="credits.html">créditos</a></p>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/5512974097036?text=Ol%C3%A1%2C%20Carolina!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp" data-fab><img src="img/icons/whatsapp.svg" alt="" width="30" height="30"></a>
+
+<script src="vendor/gsap.min.js?v=1" defer></script>
+<script src="vendor/ScrollTrigger.min.js?v=1" defer></script>
+<script src="vendor/SplitText.min.js?v=1" defer></script>
+<script src="vendor/motion.js?v=1" defer></script>
+<script src="js/main.js?v=1" defer></script>
+<script type="module" src="assets/moments/moments.js"></script>
+</body>
+</html>
